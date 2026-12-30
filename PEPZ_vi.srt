@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:02,036
+Chào mừng đến với PEPZ Virtual Lab.
+
+2
+00:00:02,186 --> 00:00:08,093
+Điện thoại Android và phòng máy của bạn, ngay trong ứng dụng Android và trình duyệt web.
+
+3
+00:00:08,244 --> 00:00:12,810
+Cùng xem cách học, cấu hình và thực hành theo từng bước.
+
+4
+00:00:13,087 --> 00:00:19,547
+Thực hành sửa chữa hệ thống và mạng với máy chủ, mạng và máy khách mô phỏng.
+
+5
+00:00:19,697 --> 00:00:25,255
+Không cần máy chủ thật, phần mềm máy ảo hay máy tính bổ sung.
+
+6
+00:00:25,520 --> 00:00:28,221
+Đầu tiên là Windows Server 2025.
+
+7
+00:00:28,371 --> 00:00:31,379
+Nhấn Power On, máy chủ thực hành đã sẵn sàng.
+
+8
+00:00:31,529 --> 00:00:33,085
+Hoặc vào thẳng bài kiểm tra.
+
+9
+00:00:33,353 --> 00:00:36,705
+Tiếp theo là máy khách Windows 11 Pro.
+
+10
+00:00:36,855 --> 00:00:41,722
+Chuyển đổi giữa hai máy chỉ với một cú nhấp, như mạng văn phòng nhỏ.
+
+11
+00:00:41,987 --> 00:00:48,130
+Mở thông tin hệ thống để xem tên, bộ xử lý, bộ nhớ và nhóm làm việc của từng máy.
+
+12
+00:00:48,387 --> 00:00:53,423
+Trong Server Manager, trình hướng dẫn thêm vai trò và tính năng chỉ dẫn từng bước.
+
+13
+00:00:53,687 --> 00:00:59,897
+Chọn Active Directory Domain Services, DHCP, DNS hoặc File Services.
+
+14
+00:01:00,047 --> 00:01:02,382
+Mỗi vai trò đều có mô tả rõ ràng.
+
+15
+00:01:02,653 --> 00:01:06,078
+Kiểm tra kỹ lựa chọn trước khi nhấn Install.
+
+16
+00:01:06,353 --> 00:01:13,523
+Sau khi cài, nâng máy chủ thành bộ điều khiển miền và xem từng vai trò trên bảng điều khiển.
+
+17
+00:01:13,787 --> 00:01:21,208
+Menu Tools có Active Directory, Group Policy, PowerShell, Event Viewer và nhiều công cụ khác.
+
+18
+00:01:21,487 --> 00:01:27,784
+Thiết lập mạng bằng cách mở thuộc tính card mạng và gán địa chỉ IP phiên bản 4.
+
+19
+00:01:28,053 --> 00:01:29,727
+Sau đó chạy kiểm tra kết nối.
+
+20
+00:01:29,877 --> 00:01:37,123
+Xem đạt hay không đạt cho từng điều kiện, rồi ping mô phỏng giữa máy chủ và máy khách.
+
+21
+00:01:37,387 --> 00:01:44,476
+Cổng học tập tích hợp có 17 bài học và 127 chủ đề, kèm theo dõi tiến độ.
+
+22
+00:01:44,753 --> 00:01:51,042
+Năm trò chơi giúp ghi nhớ linh kiện, các bước và địa chỉ IP thật vui.
+
+23
+00:01:51,320 --> 00:01:54,086
+Khi đã sẵn sàng, hãy làm bộ đề NC II.
+
+24
+00:01:54,236 --> 00:02:02,925
+Gồm 151 câu hỏi, năm bài trắc nghiệm, một bài thi tổng hợp, đồng hồ và điểm đạt 75 phần trăm.
+
+25
+00:02:03,187 --> 00:02:12,076
+Bạn cũng có thể luyện bảo mật: bảo vệ thời gian thực, quét nhanh, quét toàn bộ và cập nhật, trong mô phỏng an toàn.
+
+26
+00:02:12,353 --> 00:02:20,062
+Hai máy tính ảo. Mười bảy bài học. 151 câu hỏi. Năm trò chơi. Tất cả trong một phòng lab.
+
+27
+00:02:20,320 --> 00:02:25,509
+PEPZ Virtual Lab đã có thể tải từ Play Store dưới dạng ứng dụng Android.
+
+28
+00:02:25,659 --> 00:02:30,469
+Cài trên điện thoại hoặc máy tính bảng Android và thực hành mọi nơi.
+
+29
+00:02:30,720 --> 00:02:36,346
+Cứ sai, thử lại và tự tin hơn trước khi làm trên thiết bị thật.
+
+30
+00:02:36,496 --> 00:02:39,876
+PEPZ Virtual Lab. Học, cấu hình và thực hành.
+

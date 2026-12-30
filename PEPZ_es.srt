@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:02,036
+Te damos la bienvenida a PEPZ Virtual Lab.
+
+2
+00:00:02,186 --> 00:00:08,093
+Tu teléfono móvil Android y laboratorio de computación, dentro de tu app Android y tu navegador web.
+
+3
+00:00:08,244 --> 00:00:12,810
+Descubre cómo aprender, configurar y practicar, paso a paso.
+
+4
+00:00:13,087 --> 00:00:19,547
+Practica el servicio de sistemas informáticos y redes con un servidor, una red y un cliente simulados.
+
+5
+00:00:19,697 --> 00:00:25,255
+No necesitas un servidor real, software de máquinas virtuales ni otra computadora.
+
+6
+00:00:25,520 --> 00:00:28,221
+Primero, conoce Windows Server 2025.
+
+7
+00:00:28,371 --> 00:00:31,379
+Pulsa Encender y tu servidor de práctica estará listo.
+
+8
+00:00:31,529 --> 00:00:33,085
+O ve directamente a la prueba.
+
+9
+00:00:33,353 --> 00:00:36,705
+Sigue la computadora cliente con Windows 11 Pro.
+
+10
+00:00:36,855 --> 00:00:41,722
+Cambia entre ambos con un solo clic, como en una pequeña red de oficina.
+
+11
+00:00:41,987 --> 00:00:48,130
+Abre la información del sistema para ver el nombre, procesador, memoria y grupo de trabajo de cada equipo.
+
+12
+00:00:48,387 --> 00:00:53,423
+En el Administrador del servidor, el asistente para agregar roles y características te guía paso a paso.
+
+13
+00:00:53,687 --> 00:00:59,897
+Elige Servicios de dominio de Active Directory, DHCP, DNS o Servicios de archivos.
+
+14
+00:01:00,047 --> 00:01:02,382
+Cada rol incluye una descripción clara.
+
+15
+00:01:02,653 --> 00:01:06,078
+Revisa bien tus selecciones antes de pulsar Instalar.
+
+16
+00:01:06,353 --> 00:01:13,523
+Tras la instalación, promueve tu servidor a controlador de dominio y observa cada rol en el panel.
+
+17
+00:01:13,787 --> 00:01:21,208
+El menú Herramientas pone Active Directory, Directiva de grupo, PowerShell, Visor de eventos y más a tu alcance.
+
+18
+00:01:21,487 --> 00:01:27,784
+Configura la red abriendo las propiedades del adaptador y asignando una dirección IP versión 4.
+
+19
+00:01:28,053 --> 00:01:29,727
+Luego ejecuta la prueba de conexión.
+
+20
+00:01:29,877 --> 00:01:37,123
+Verás aprobado o fallido en cada condición, seguido de un ping simulado entre el servidor y el cliente.
+
+21
+00:01:37,387 --> 00:01:44,476
+El portal de aprendizaje integrado ofrece 17 lecciones y 127 temas, con seguimiento del progreso.
+
+22
+00:01:44,753 --> 00:01:51,042
+Cinco juegos te ayudan a recordar piezas de computadora, pasos y direcciones IP mientras te diviertes.
+
+23
+00:01:51,320 --> 00:01:54,086
+Cuando estés listo, haz el kit de prueba NC II.
+
+24
+00:01:54,236 --> 00:02:02,925
+Tiene 151 preguntas, cinco cuestionarios, un examen mixto, temporizador y una nota mínima del 75 por ciento.
+
+25
+00:02:03,187 --> 00:02:12,076
+También puedes practicar tareas de seguridad, como protección en tiempo real, análisis rápidos y completos y actualizaciones, en una simulación segura.
+
+26
+00:02:12,353 --> 00:02:20,062
+Dos equipos virtuales. Diecisiete lecciones. 151 preguntas. Cinco juegos. Todo en un laboratorio.
+
+27
+00:02:20,320 --> 00:02:25,509
+PEPZ Virtual Lab ya se puede descargar en Play Store como aplicación Android.
+
+28
+00:02:25,659 --> 00:02:30,469
+Instálala en tu teléfono o tableta Android y practica donde estés.
+
+29
+00:02:30,720 --> 00:02:36,346
+Equivócate, inténtalo de nuevo y gana confianza antes de trabajar con equipos reales.
+
+30
+00:02:36,496 --> 00:02:39,876
+PEPZ Virtual Lab. Aprende, configura y practica.
+
