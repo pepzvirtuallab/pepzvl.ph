@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:02,036
+Selamat datang di PEPZ Virtual Lab.
+
+2
+00:00:02,186 --> 00:00:08,093
+Ponsel Android dan lab komputer Anda, langsung di aplikasi Android dan peramban web.
+
+3
+00:00:08,244 --> 00:00:12,810
+Lihat cara belajar, mengonfigurasi, dan berlatih, langkah demi langkah.
+
+4
+00:00:13,087 --> 00:00:19,547
+Berlatih servis sistem komputer dan jaringan dengan server, jaringan, dan klien simulasi.
+
+5
+00:00:19,697 --> 00:00:25,255
+Tidak perlu server asli, perangkat lunak mesin virtual, atau komputer tambahan.
+
+6
+00:00:25,520 --> 00:00:28,221
+Pertama, kenali Windows Server 2025.
+
+7
+00:00:28,371 --> 00:00:31,379
+Tekan Power On, dan server latihan Anda siap.
+
+8
+00:00:31,529 --> 00:00:33,085
+Atau langsung ke ujian.
+
+9
+00:00:33,353 --> 00:00:36,705
+Berikutnya komputer klien Windows 11 Pro.
+
+10
+00:00:36,855 --> 00:00:41,722
+Beralih di antara keduanya dengan satu klik, seperti jaringan kantor kecil.
+
+11
+00:00:41,987 --> 00:00:48,130
+Buka informasi sistem untuk memeriksa nama, prosesor, memori, dan workgroup tiap komputer.
+
+12
+00:00:48,387 --> 00:00:53,423
+Di Server Manager, wizard Add Roles and Features memandu Anda langkah demi langkah.
+
+13
+00:00:53,687 --> 00:00:59,897
+Pilih Active Directory Domain Services, DHCP, DNS, atau File Services.
+
+14
+00:01:00,047 --> 00:01:02,382
+Setiap peran memiliki penjelasan yang jelas.
+
+15
+00:01:02,653 --> 00:01:06,078
+Periksa pilihan Anda dengan teliti sebelum menekan Install.
+
+16
+00:01:06,353 --> 00:01:13,523
+Setelah instalasi, promosikan server menjadi domain controller dan lihat tiap peran di dasbor.
+
+17
+00:01:13,787 --> 00:01:21,208
+Menu Tools menyediakan Active Directory, Group Policy, PowerShell, Event Viewer, dan lainnya.
+
+18
+00:01:21,487 --> 00:01:27,784
+Atur jaringan dengan membuka properti adaptor dan memberi alamat IP versi 4.
+
+19
+00:01:28,053 --> 00:01:29,727
+Lalu jalankan uji koneksi.
+
+20
+00:01:29,877 --> 00:01:37,123
+Lihat hasil lulus atau gagal tiap syarat, diikuti ping simulasi antara server dan klien.
+
+21
+00:01:37,387 --> 00:01:44,476
+Portal belajar bawaan menyediakan 17 pelajaran dan 127 topik, dengan pelacakan kemajuan.
+
+22
+00:01:44,753 --> 00:01:51,042
+Lima permainan membantu mengingat komponen, langkah, dan pengalamatan IP sambil bersenang-senang.
+
+23
+00:01:51,320 --> 00:01:54,086
+Jika sudah siap, kerjakan Test Kit NC II.
+
+24
+00:01:54,236 --> 00:02:02,925
+Ada 151 soal, lima kuis, ujian campuran, pengatur waktu, dan nilai lulus 75 persen.
+
+25
+00:02:03,187 --> 00:02:12,076
+Latih juga keamanan, seperti perlindungan real-time, pemindaian cepat dan penuh, serta pembaruan, dalam simulasi aman.
+
+26
+00:02:12,353 --> 00:02:20,062
+Dua komputer virtual. Tujuh belas pelajaran. 151 soal. Lima permainan. Semua dalam satu lab.
+
+27
+00:02:20,320 --> 00:02:25,509
+PEPZ Virtual Lab kini dapat diunduh dari Play Store sebagai aplikasi Android.
+
+28
+00:02:25,659 --> 00:02:30,469
+Pasang di ponsel atau tablet Android dan berlatih di mana saja.
+
+29
+00:02:30,720 --> 00:02:36,346
+Buat kesalahan, coba lagi, dan bangun percaya diri sebelum memakai peralatan asli.
+
+30
+00:02:36,496 --> 00:02:39,876
+PEPZ Virtual Lab. Belajar, konfigurasi, dan berlatih.
+

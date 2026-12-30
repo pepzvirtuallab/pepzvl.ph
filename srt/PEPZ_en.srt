@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:02,036
+Welcome to PEPZ Virtual Lab.
+
+2
+00:00:02,186 --> 00:00:08,093
+Your Android mobile phone and computer lab, right inside your Android app and web browser.
+
+3
+00:00:08,244 --> 00:00:12,810
+Come and see how you can learn, configure, and practice, one step at a time.
+
+4
+00:00:13,087 --> 00:00:19,547
+Practice computer system servicing and networking with a simulated server, network, and client.
+
+5
+00:00:19,697 --> 00:00:25,255
+No real server, virtual machine software, or extra computer is needed.
+
+6
+00:00:25,520 --> 00:00:28,221
+First, meet Windows Server 2025.
+
+7
+00:00:28,371 --> 00:00:31,379
+Press Power On, and your practice server is ready.
+
+8
+00:00:31,529 --> 00:00:33,085
+Or go straight to the test.
+
+9
+00:00:33,353 --> 00:00:36,705
+Next is the Windows 11 Pro client computer.
+
+10
+00:00:36,855 --> 00:00:41,722
+Switch between the two with a single click, just like a small office network.
+
+11
+00:00:41,987 --> 00:00:48,130
+Open the system information to check each computer's name, processor, memory, and workgroup.
+
+12
+00:00:48,387 --> 00:00:53,423
+In Server Manager, the Add Roles and Features Wizard guides you step by step.
+
+13
+00:00:53,687 --> 00:00:59,897
+Choose Active Directory Domain Services, DHCP, DNS, or File Services.
+
+14
+00:01:00,047 --> 00:01:02,382
+Each role comes with a clear description.
+
+15
+00:01:02,653 --> 00:01:06,078
+Review your selections carefully before you press Install.
+
+16
+00:01:06,353 --> 00:01:13,523
+After installation, promote your server to a domain controller, and watch each role appear on the dashboard.
+
+17
+00:01:13,787 --> 00:01:21,208
+The Tools menu puts Active Directory, Group Policy, PowerShell, Event Viewer, and more, within easy reach.
+
+18
+00:01:21,487 --> 00:01:27,784
+Set up networking by opening the adapter properties, and assigning an I P version 4 address.
+
+19
+00:01:28,053 --> 00:01:29,727
+Then run the connection test.
+
+20
+00:01:29,877 --> 00:01:37,123
+See a pass or fail result for every condition, followed by a simulated ping between the server and the client.
+
+21
+00:01:37,387 --> 00:01:44,476
+The built-in learning portal offers 17 lessons and 127 topics, with progress tracking.
+
+22
+00:01:44,753 --> 00:01:51,042
+Five game lessons help you remember computer parts, steps, and I P addressing, while having fun.
+
+23
+00:01:51,320 --> 00:01:54,086
+When you are ready, take the N C two Test Kit.
+
+24
+00:01:54,236 --> 00:02:02,925
+It has 151 questions, five quizzes, a mixed exam, a timer, and a passing score of 75 percent.
+
+25
+00:02:03,187 --> 00:02:12,076
+You can also practice security tasks, such as real-time protection, quick scans, full scans, and updates, in a safe simulation.
+
+26
+00:02:12,353 --> 00:02:20,062
+Two virtual computers. Seventeen lessons. 151 questions. Five games. All in one lab.
+
+27
+00:02:20,320 --> 00:02:25,509
+PEPZ Virtual Lab can now be downloaded from the Play Store, as an Android app.
+
+28
+00:02:25,659 --> 00:02:30,469
+Install it on your Android phone or tablet, and practice wherever you are.
+
+29
+00:02:30,720 --> 00:02:36,346
+Make mistakes, try again, and build your confidence before working on real equipment.
+
+30
+00:02:36,496 --> 00:02:39,876
+PEPZ Virtual Lab. Learn, configure, and practice.
+
